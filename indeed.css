@@ -1,0 +1,103 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.task3{
+  /* border: 1px solid black; */
+    width: 80%;
+    margin: 5px auto;
+    height: 4rem;
+    position: relative;
+    background-color: white;
+
+}
+.task3 .task3logo{
+    /* border: 1px solid blue; */
+    width: 4rem;
+    height: 100%;
+    position: absolute;
+    left: 2rem;
+}
+.task3logo img{
+    width: 100%;
+}
+.task3 .searchDiv{
+    /* border: 1px solid rgb(31, 31, 29); */
+    width: 30%;
+    height: 60%;
+    position: absolute;
+    left: 10%;
+    top: 20%;
+    display: flex;
+}
+.searchDiv .task3Search{
+    /* border: 1px solid red; */
+    width: 10%;
+    background-color: rgba(135, 207, 235, 0.459);
+}
+.task3Search i{
+    margin-top: 10px;
+    margin-left: 5px;
+}
+.searchDiv .task3In{
+    /* border: 1px solid blue; */
+    width: 90%;
+}
+.task3In input{
+    width: 100%;
+    height: 100%;
+    border: none;
+    background-color: rgba(135, 207, 235, 0.466);
+}
+.task3In input:focus{
+    outline: none;
+}
+
+.task3 .task3Icons{
+    /* border: 1px solid green; */
+    width: 30%;
+    position: absolute;
+    right: 7rem;
+    height: 100%;
+    display: flex;
+}
+.task3Icons .task3icon a i{
+    font-size: 30px;
+    color: rgb(3, 3, 3);
+    
+    /* border: 1px solid red; */
+    margin-top: 25%;
+    margin-left: 5px;
+    
+} 
+.task3 .task3Last{
+    border: 1px solid rgb(73, 72, 73);
+    width: 10%;
+    position: absolute;
+    right: 0;
+    height: 100%;
+    display: flex;
+    border-bottom: none;
+    border-top: none;
+    border-right: none;
+}
+
+.task3Icons .task3icon{
+    /* border: 1px solid red; */
+    height: 100%;
+    width: 20%;
+}
+.task3Last .task3lDiv{
+    /* border: 1px solid rgb(42, 66, 6); */
+    width: 50%; 
+     height: 100%;
+}
+.task3lDiv i{
+    font-size: 30px;
+    color: rgb(3, 3, 3);
+    /* border: 1px solid red; */
+    margin-top: 25%;
+    margin-left: 5px;
+    
+}
