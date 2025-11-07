@@ -11,4 +11,71 @@
     position: relative;
     background-color: black;
 
+
+}
+.task2 .logo2{
+    /* border: 1px solid red; */
+    width: 4rem;
+    height: 100%;
+    position: absolute;
+    left: 2rem;
+
+}
+.logo2 .task2logo{
+    width: 100%;
+     height: 100%;
+}
+.task2 .menu2{
+    /* border: 1px solid blue; */
+    position: absolute;
+    height: 40%;
+    width: 40rem;
+    left: 6rem;
+    top: 3vh;
+
+}
+.menu2 a{
+    text-decoration: none;
+    color: white;
+    margin-left: 1vh;
+    font-size: 90%;
+    /* border: 1px solid yellow; */
+
+}
+
+.task2last{
+    /* border: 1px solid rgb(238, 14, 14); */
+    position: absolute;
+    right: 1rem;
+    width: 30%;
+    height: 100%;
+    display: flex;
+    justify-content: space-evenly;
+}
+.task2last .task2l{
+    /* border: 1px solid yellow; */
+    width: 20%;
+    height: 100%;
+    position: relative;
+    color: white;
+
+}
+.task2last .task2f{
+    /* border: 1px solid yellow; */
+    width: 30%;
+    height: 100%;
+    position: relative;
+    color: white;
+    padding-top: 1rem;
+}
+.task2f a{
+    margin-left: 10px;
+    color: white;
+}
+.task2l i{
+    color: white;
+    font-size: 30px;
+    position: absolute;
+    top: 25%;
+    left: 20%;
 }
