@@ -30,6 +30,7 @@
 .task5Menu i{
     width: 100%;
     font-size: 2rem;
+    color: black;
 }
 .task5Div1 .task5logo{
     /* border: 1px solid purple; */
@@ -47,7 +48,7 @@
     border: 1px solid rgb(57, 57, 58);
     width: 45%;
     height: 2rem;
-    margin-top: 3vh;
+    margin-top: 2.5vh;
     margin-left: 10%;
     display: flex;
 }
