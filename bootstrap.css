@@ -1,0 +1,87 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.task8 {
+    /* border: 1px solid black; */
+    width: 80%;
+    margin: 5px auto;
+    height: 4rem;
+    background-color:#620bec;
+    position: relative;
+
+}
+.task8 .task8box1{
+    border: 1px solid white;
+    width: 5%;
+    height: 80%;
+    position: absolute;
+    top: 10%;
+    left:2%;
+    border-radius: 10%;
+}
+.task8box1 h1{
+    color: white;
+    font-size: 2rem;
+    margin-left: 30%;
+}
+
+.task8 .task8box2{
+    /* border: 1px solid red; */
+    width: 45%;
+    height: 2rem;
+    position: absolute;
+    left: 8%;
+    top: 35%;
+}
+.task8box2 a{
+    margin-right: 1%;
+    color: white;
+    text-decoration: none;
+}
+
+.task8 .task8box3{
+    /* border: 1px solid red; */
+    width: 22%;
+    position: absolute;
+    right: 11%;
+    height: 50%;
+    top: 25%;
+    display: flex;
+    gap: 1%;
+}
+.task8box3 .task8Icons{
+    /* border: 1px solid black; */
+    width: 15%;
+}
+.task8box3 .task89Icons{
+    /* border: 1px solid black; */
+    width: 25%;
+}
+.task89Icons a{
+    color: white;
+    text-decoration: none;
+}
+.task8Icons i{
+    color: rgb(247, 242, 242);
+    font-size:4vh;
+}
+.task8 .task8box4{
+    border: 1px solid yellow;
+    width: 10%;
+    height: 60%;
+    position: absolute;
+    right: 1%;
+    top: 20%;
+    padding: 5px;
+    border-radius: 10%;
+    
+}
+.task8box4 a{
+    color: white;
+    text-decoration: none;
+    padding-left: 12%;
+
+}
