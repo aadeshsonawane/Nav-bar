@@ -1,0 +1,100 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.task5{
+    /* border: 1px solid black; */
+    width: 80%;
+    margin: 5px auto;
+    height: 4rem;
+    background-color:white;
+    display: flex;
+
+}
+.task5Div1{
+    /* border: 1px solid red; */
+    width: 20%;
+    height: 3rem;
+    margin-top: 7px;
+    display: flex;
+}
+.task5Div1 .task5Menu{
+    /* border: 1px solid blue; */
+    width: 25%;
+    height: 80%;
+    margin: 5px;
+    margin-left: 20px;
+
+}
+.task5Menu i{
+    width: 100%;
+    font-size: 2rem;
+}
+.task5Div1 .task5logo{
+    /* border: 1px solid purple; */
+    width: 100%;
+    height: 80%;
+    margin-top: 5px;
+    margin-left: 20px;
+
+}
+.task5logo img{
+    width: 100%;
+    margin-top: 3%;
+}
+.task5Div2{
+    border: 1px solid rgb(57, 57, 58);
+    width: 45%;
+    height: 2rem;
+    margin-top: 3vh;
+    margin-left: 10%;
+    display: flex;
+}
+.task5Div2 .task5search{
+    /* border: 1px solid red; */
+    width: 90%;
+    height: 100%;
+}
+.task5search input{
+    padding-left: 10px;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+.task5search input:focus{
+    outline: none;
+}
+.task5Div2 .task5Sicon{
+     border: 1px solid rgb(71, 71, 71);
+     width: 10%;
+     height: 100%;
+     border-bottom: none;
+     border-top: none;
+     border-right: none;
+
+}
+.task5Sicon i{
+    font-size: 20px;
+    margin-top: 1vh;
+    margin-left: 1vh;
+
+}
+.task5Div3{
+    /* border: 1px solid rgb(60, 255, 0); */
+    width: 20%;
+    height: 2rem;
+    margin-left: 4%;
+    margin-top: 1rem;
+    display: flex;
+    justify-content: space-evenly;
+}
+.task5Div3 .task5icon{
+    /* border: 1px solid black; */
+    width: 15%;
+}
+.task5Div3 .task5icon i{
+    font-size: 30px;
+    color: black;
+}
+
