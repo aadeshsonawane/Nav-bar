@@ -1,0 +1,117 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.task7 {
+    /* border: 1px solid black; */
+    width: 80%;
+    margin: 5px auto;
+    height: 4rem;
+    background-color: white;
+    position: relative;
+
+}
+.task7 .task7box1{
+    /* border: 1px solid red; */
+    width: 16%;
+    height: 100%;
+    position: absolute;
+    left: 1%;
+    display: flex;
+    justify-content: center;
+    gap: 5%;
+
+}
+.task7box1 .box1task7{
+    /* border: 1px solid black; */
+    width: 30%;
+    height: 80%;
+    margin-top: 3%;
+    position: relative;
+
+}
+.box1task7 i{
+    font-size: 2rem;
+    color: black;
+    margin-top: 15%;
+    margin-left: 15%;
+}
+.box1task7 img{
+    width: 80%;
+}
+.box1task7 p{
+    font-weight: 700;
+    position: absolute;
+    top: 20%;
+    font-size: larger;
+    
+}
+.task7 .task7box2{
+    /* border: 1px solid rgb(19, 29, 19); */
+    width: 45%;
+    height: 80%;
+    left: 20rem;
+    position: absolute;
+    top: 10%;
+    display: flex;
+    border-radius: 8px;
+    background-color: rgba(121, 119, 119, 0.185);
+}
+.task7box2 .box2Logo{
+    /* border: 1px solid rgb(255, 0, 0); */
+    width: 10%;
+    height: 100%;
+    position: relative;
+
+}
+.box2Logo i{
+    font-size: 4vh;
+    position: absolute;
+    top: 20%;
+    left: 20%;
+}
+.task7box2 .box2Search{
+    /* border: 1px solid rebeccapurple; */
+    width: 85%;
+    
+}
+.box2Search input{
+    width: 100%;
+    height: 100%;
+    padding-left: 1rem;
+    font-size: 1rem;
+    border: none;
+    background-color: rgba(121, 119, 119, 0);
+}
+.box2Search input:focus{
+    outline: none;
+}
+.task7box2 .box2Icon{
+    /* border: 1px solid black; */
+    width: 5%;
+}
+.box2Icon i{
+    color: black;
+    margin-top: 60%;
+}
+.task7 .task7box3{
+    /* border: 1px solid rgb(48, 48, 13); */
+    width: 18%;
+    position: absolute;
+    right: 0;
+    height: 100%;
+    display: flex;
+    gap: 1rem;
+}
+.task7box3 .box3Icons{
+    /* border: 1px solid blue; */
+    width: 17%;
+    height: 50%;
+    margin-top: 8%;
+}
+.box3Icons i{
+    color: black;
+    font-size: 4vh;
+}

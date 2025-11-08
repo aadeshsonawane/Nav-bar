@@ -1,18 +1,20 @@
-*{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
-.task6{
+
+.task6 {
     /* border: 1px solid black; */
     width: 80%;
     margin: 5px auto;
     height: 4rem;
-    background-color:white;
+    background-color: white;
     position: relative;
 
 }
-.task6box1{
+
+.task6box1 {
     /* border: 1px solid black; */
     width: 10%;
     height: 70%;
@@ -22,16 +24,17 @@
     display: flex;
     /* justify-content: space-between; */
     gap: 5%;
-    
 
 }
-.task6box1 .task6flogo{
+
+.task6box1 .task6flogo {
     /* border: 1px solid red; */
     width: 40%;
     height: 100%;
     border-radius: 50%;
 }
-.task6box1 .task6slogo{
+
+.task6box1 .task6slogo {
     /* border: 1px solid purple; */
     width: 40%;
     height: 100%;
@@ -39,17 +42,20 @@
     position: relative;
     background-color: rgba(128, 128, 128, 0.349);
 }
-.task6slogo i{
+
+.task6slogo i {
     font-size: 3vh;
     position: absolute;
     top: 25%;
     left: 20%;
 
 }
-.task6flogo img{
+
+.task6flogo img {
     width: 100%;
 }
-.task6box2{
+
+.task6box2 {
     /* border: 1px solid red; */
     width: 50%;
     height: 70%;
@@ -61,17 +67,19 @@
 
 }
 
-.task6box2 .task6Div{
+.task6box2 .task6Div {
     /* border: 1px solid blue; */
     width: 10%;
 }
-.task6Div i{
+
+.task6Div i {
     font-size: 2rem;
     margin-top: 1vh;
     margin-left: 1vh;
     color: black;
 }
-.task6box3{
+
+.task6box3 {
     /* border: 1px solid green; */
     width: 17%;
     height: 70%;
@@ -81,18 +89,20 @@
     display: flex;
     justify-content: space-between;
 }
-.task6box3 .task6lDiv{
+
+.task6box3 .task6lDiv {
     width: 20%;
     /* border: 1px solid red; */
     border-radius: 50%;
     background-color: rgba(128, 128, 128, 0.26);
     position: relative;
 }
-.task6lDiv i{
+
+.task6lDiv i {
     font-size: 4vh;
     position: absolute;
     top: 20%;
     color: black;
     right: 5%;
-    
+
 }
