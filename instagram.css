@@ -9,6 +9,52 @@
     margin: 5px auto;
     height: 4rem;
     position: relative;
-    background-color:white;
+    background-color:white  ;
 
+}
+.task4 .task4logo{
+    /* border: 1px solid rgb(240, 9, 9); */
+    width: 12%;
+    height: 100%;
+    position: absolute;
+    left: 2rem;
+}
+.task4logo img{
+    width: 100%;
+    height: 100%;
+}
+.task4 .task4Search{
+    /* border: 1px solid purple; */
+    width: 30%;
+    height: 50%;
+    position: absolute;
+    left: 20rem;
+    top: 1rem;
+}
+.task4Search input{
+    width: 80%;
+    height: 100%;
+    text-align: center;
+}
+.task4Search input:focus{
+    outline: none;
+}
+
+.task4 .task4icons{
+    /* border: 1px solid red; */
+    width: 25%;
+    height: 60%;
+    position: absolute;
+    right: 1rem;
+    top: 1rem;
+    display: flex;
+}
+.task4icons .task4Icon{
+    /* border: 1px solid black; */
+    width: 20%;
+    height: 100%;
+}
+.task4Icon i{
+    font-size: 30px;
+    color: black;
 }
