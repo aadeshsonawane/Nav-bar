@@ -1,0 +1,52 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.task9 {
+    /* border: 1px solid black; */
+    width: 80%;
+    margin: 5px auto;
+    height: 4rem;
+    background-color:#f5f4f8;
+    position: relative;
+
+}
+.task9 .task9box1{
+    /* border: 1px solid black; */
+    width: 15%;
+    height: 70%;
+    position: absolute;
+    top: 15%;
+    left: 5%;
+
+
+}
+.task9box1 img{
+    width: 100%;
+}
+.task9 .task9box2{
+ /* border: 1px solid rebeccapurple; */
+ width: 15%;
+ height: 70%;
+ position: absolute;
+ right: 5%;
+ top: 15%;
+ display: flex;
+    
+}
+.task9box2 .task9Div{
+    /* border: 1px solid black; */
+    width: 25%;
+    height: 100%;
+    position: relative;
+}
+.task9Div i{
+    font-size: 4vh;
+    position: absolute;
+    top: 15%;
+    left: 10%;
+    color: black;
+
+}
